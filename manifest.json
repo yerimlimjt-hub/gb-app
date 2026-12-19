@@ -1,2 +1,2 @@
-{"name":"경북팀 영업활동 기록","short_name":"경북영업","start_url":"./","scope":"./","display":"standalone","orientation":"portrait","background_color":"#f3f1ea","theme_color":"#14281c",
+{"name":"경북팀","short_name":"경북팀","start_url":"./","scope":"./","display":"standalone","orientation":"portrait","background_color":"#f3f1ea","theme_color":"#14281c",
 "icons":[{"src":"icon-192.png","sizes":"192x192","type":"image/png"},{"src":"icon-512.png","sizes":"512x512","type":"image/png"},{"src":"icon-maskable.png","sizes":"512x512","type":"image/png","purpose":"maskable"}]}
